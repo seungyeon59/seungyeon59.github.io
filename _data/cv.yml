@@ -1,12 +1,13 @@
 cv:
-  name: Seungyeon Back
+  name: Seungyeon (Lilly) Back
   label: M.S. Student in Artificial Intelligence, Hanyang University | Visiting Student, Carnegie Mellon University
   email: seungyeo@andrew.cmu.edu
   location: Pittsburgh, PA, USA
   image: prof_pic.jpeg
   summary: >
     M.S. student in Artificial Intelligence at Hanyang University, advised by Prof. Dong-Kyu Chae,
-    with a B.S. in Mathematics, currently a visiting student at Carnegie Mellon University.
+    with a B.S. in Mathematics, currently a visiting student at Carnegie Mellon University in the WInE Lab
+    (Prof. Sherry Tongshuang Wu, LTI), contributing to the development of DocWriter, a writing agent.
     Research interests include LLM Reasoning, LLM Agent, and RAG. Co-first author of AdapDict
     (CSCW 2026) and currently working on graph-based retrieval for real-time recommendation in
     collaboration with LG Electronics.
@@ -27,13 +28,14 @@ cv:
       - institution: Carnegie Mellon University
         location: Pittsburgh, PA, USA
         url: https://www.cmu.edu/
-        area: ""
+        area: School of Computer Science, Software and Societal Systems Department (S3D)
         studyType: Visiting Student
         start_date: 2026-08-01
         end_date: 2027-02-01
         score: ""
         courses: ""
-        highlights: []
+        highlights:
+          - "WInE Lab, Prof. Sherry Tongshuang Wu (Language Technologies Institute, LTI)"
 
       - institution: Hanyang University
         location: Seoul, South Korea
@@ -61,6 +63,15 @@ cv:
           - "Minors: Big Data Convergence, Biomedical Engineering"
 
     Experience:
+      - company: WInE Lab, Carnegie Mellon University
+        position: Visiting Researcher, DocWriter
+        location: Pittsburgh, PA, USA
+        start_date: 2026-10-01
+        end_date: ""
+        summary: Contributing to the development of DocWriter, a writing agent, in Prof. Sherry Tongshuang Wu's lab (Language Technologies Institute, LTI).
+        highlights:
+          - "Lab: https://www.cs.cmu.edu/~sherryw/group.html"
+
       - company: Hanyang University (in collaboration with LG Electronics)
         position: Graduate Researcher, GraphRAG-based Recommendation System
         location: Seoul, South Korea
@@ -88,9 +99,9 @@ cv:
           - "Manhwi Han*"
           - "SeungYeon Back*"
           - "Dong-Kyu Chae"
-        publisher: CSCW 2026 (Accepted)
-        releaseDate: 2026-01-01
-        url: ""
+        publisher: "CSCW Companion '26 (ACM), pp. 363-368"
+        releaseDate: 2026-10-10
+        url: "https://dl.acm.org/doi/10.1145/3785651.3831546"
         summary: >
           Proposed a level- and domain-adaptive explanation framework for controllable explanation generation in LLMs.
           Designed a generator-verifier loop with structured outputs, reducing hallucination by 50%. Developed a

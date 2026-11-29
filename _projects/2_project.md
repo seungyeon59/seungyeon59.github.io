@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "AdapDict: Level- and Domain-Adaptive Educational Dictionary"
-description: "Co-first author · CSCW 2026 (Accepted)"
+description: "Co-first author · CSCW Companion 2026"
 img: assets/img/adapdict.jpeg
 importance: 2
 category: research
@@ -73,5 +73,7 @@ The honest weak spot is encyclopedia paragraphs, where the win rate falls to 56.
 - Designed a generator–verifier loop with structured outputs, cutting hallucinated dictionary outputs from 40% to 20%.
 - Developed a user-adaptive prompting mechanism for multi-dimensional control of explanation difficulty.
 - Conducted a user study (n=41) demonstrating improved clarity, usability, and domain-specific understanding over baseline tools.
+
+[Paper (ACM Digital Library)](https://dl.acm.org/doi/10.1145/3785651.3831546)
 
 {% cite adapdict2026 %}

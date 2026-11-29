@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: M.S. Student in Artificial Intelligence, Hanyang University
+subtitle: Visiting Student at Carnegie Mellon University (WInE Lab) · M.S. Student in Artificial Intelligence, Hanyang University
 
 profile:
   align: right
@@ -27,8 +27,8 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-M.S. student in Artificial Intelligence at Hanyang University, advised by Prof. [Dong-Kyu Chae](https://dkchae.github.io/). B.S. in Mathematics (minors in Big Data Convergence and Biomedical Engineering), graduated Cum Laude.
+I am a visiting student at Carnegie Mellon University from August 2026 to February 2027, in the Software and Societal Systems Department (S3D) of the School of Computer Science. I currently do research in the [WInE Lab](https://www.cs.cmu.edu/~sherryw/group.html) with Prof. [Sherry Tongshuang Wu](https://www.cs.cmu.edu/~sherryw/) of the [Language Technologies Institute (LTI)](https://www.lti.cs.cmu.edu/), where I study writing agents and help develop DocWriter, a writing agent.
 
-My research interests include **LLM Reasoning**, **LLM Agent**, and **RAG (Retrieval-Augmented Generation)**. I am a co-first author of _AdapDict_, a level- and domain-adaptive educational dictionary and encyclopedia system built on LLMs, accepted to CSCW 2026. I am currently working on a graph-based recommendation system in collaboration with LG Electronics, developing dual-graph retrieval pipelines and LLM-based path reasoning for explainable, real-time content recommendation.
+I am also an M.S. student in Artificial Intelligence at Hanyang University, advised by Prof. [Dong-Kyu Chae](https://dkchae.github.io/). I received my B.S. in Mathematics from Hanyang University with minors in Big Data Convergence and Biomedical Engineering, and I graduated Cum Laude.
 
-I am currently a visiting student at Carnegie Mellon University (Aug 2026 – Feb 2027).
+My research interests include LLM reasoning, LLM agents, and retrieval-augmented generation (RAG). I am a co-first author of AdapDict, an LLM-based educational dictionary and encyclopedia system that adapts its explanations to the user's level and field, and our paper was published at [CSCW 2026](https://dl.acm.org/doi/10.1145/3785651.3831546). I also worked on a graph-based recommendation system in collaboration with LG Electronics, where I developed dual-graph retrieval pipelines and LLM-based path reasoning for explainable, real-time content recommendation.
